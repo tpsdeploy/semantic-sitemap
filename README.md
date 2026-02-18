@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Semantic Sitemap Generator
 
 ## Metadata
@@ -88,3 +89,7 @@ semantic-sitemap-generator/
 
 ## License
 MIT
+=======
+# semantic-sitemap
+Semantic Sitemap Generator, in JS as Well as free WordPress Plugin
+>>>>>>> ac6e0994b91d0b146772fb7d82d1aaf7e9cbe074
